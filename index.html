@@ -1,26 +1,1011 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Watersparles Technologies</title>
-    <link rel="stylesheet" href="/style.css" />
-    <script src="/script.js" defer></script>
-  </head>
-  <body>
-    <h1>Lorem ipsum dolor sit amet.</h1>
-    <p>
-      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolor excepturi
-      cupiditate iusto doloremque quos quisquam nesciunt assumenda possimus?
-      Quisquam doloribus harum quaerat quas in a quis ab ipsa, ullam delectus
-      aliquam eligendi exercitationem alias praesentium laudantium recusandae
-      repudiandae voluptas error asperiores fuga voluptatibus suscipit vitae.
-      Ipsam, a sequi harum vitae quas accusamus iusto eos temporibus nobis
-      cupiditate ipsa ea illo sint cum, facere nostrum soluta laboriosam, magni
-      impedit quaerat beatae ullam. Deserunt sequi, soluta asperiores cum
-      expedita quae voluptate explicabo reiciendis veritatis voluptatum
-      cupiditate ex corporis magnam natus saepe, impedit autem! In accusantium
-      et dolorem vero dolores omnis quibusdam consequuntur.
-    </p>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Haven Caf&eacute; | Freshly Brewed Happiness</title>
+  <meta name="description" content="Brew Haven Caf&eacute; - Experience handcrafted coffee, delicious pastries, and a cozy atmosphere. Order online or visit us today." />
+  <meta name="keywords" content="coffee shop, cafe, espresso, latte, cappuccino, pastries, brew haven" />
+  <meta name="author" content="Brew Haven Caf&eacute;" />
+  <meta property="og:title" content="Brew Haven Caf&eacute; | Freshly Brewed Happiness" />
+  <meta property="og:description" content="Experience handcrafted coffee, delicious pastries, and a cozy atmosphere." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="loader">
+      <i class="fas fa-coffee"></i>
+      <p>Brewing...</p>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Brew Haven Caf&eacute; - Home">
+        <i class="fas fa-mug-hot"></i>
+        <span>Brew Haven</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#menu" class="nav-link" role="menuitem">Menu</a></li>
+        <li role="none"><a href="#gallery" class="nav-link" role="menuitem">Gallery</a></li>
+        <li role="none"><a href="#testimonials" class="nav-link" role="menuitem">Testimonials</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+        <li role="none"><a href="#order" class="nav-link nav-cta" role="menuitem">Order Online</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title animate-fade-up">Freshly Brewed Happiness<br />in Every Cup.</h1>
+      <p class="hero-subtitle animate-fade-up delay-1">Experience handcrafted coffee, delicious pastries, and a cozy atmosphere.</p>
+      <div class="hero-buttons animate-fade-up delay-2">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#order" class="btn btn-secondary">Order Online</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">About Brew Haven</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=600&h=700&fit=crop" alt="Interior of Brew Haven Caf&eacute; with warm lighting and cozy seating" loading="lazy" />
+          <div class="about-image-badge">
+            <span class="badge-number">10+</span>
+            <span class="badge-text">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <h3>Where Every Cup Tells a Story</h3>
+          <p>Welcome to Brew Haven Caf&eacute;, where passion meets perfection in every cup. Founded in 2014, we've been on a mission to bring the finest coffee experience to our community. Our journey began with a simple belief: great coffee has the power to bring people together.</p>
+          <p>We source our beans from the world's most renowned coffee regions &mdash; from the highlands of Ethiopia to the volcanic soils of Colombia. Each batch is carefully roasted in small quantities to ensure maximum freshness and flavor, then skillfully prepared by our team of expert baristas.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-seedling"></i>
+              <div>
+                <h4>Premium Beans</h4>
+                <p>Ethically sourced from the world's finest farms</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-user-tie"></i>
+              <div>
+                <h4>Skilled Baristas</h4>
+                <p>Trained artisans crafting your perfect cup</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-heart"></i>
+              <div>
+                <h4>Welcoming Space</h4>
+                <p>A cozy haven for work, relaxation, and connection</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="section why-choose-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Us</span>
+        <h2 class="section-title">Why Choose Brew Haven</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal-up">
+          <div class="feature-icon"><i class="fas fa-award"></i></div>
+          <h3>Premium Coffee Beans</h3>
+          <p>We source only the finest Arabica and Robusta beans from sustainable farms around the world.</p>
+        </div>
+        <div class="feature-card reveal-up">
+          <div class="feature-icon"><i class="fas fa-wifi"></i></div>
+          <h3>Free Wi-Fi</h3>
+          <p>Stay connected with our high-speed complimentary Wi-Fi throughout the entire caf&eacute;.</p>
+        </div>
+        <div class="feature-card reveal-up">
+          <div class="feature-icon"><i class="fas fa-bread-slice"></i></div>
+          <h3>Fresh Daily Pastries</h3>
+          <p>Our pastries are baked fresh every morning using premium ingredients and traditional recipes.</p>
+        </div>
+        <div class="feature-card reveal-up">
+          <div class="feature-icon"><i class="fas fa-smile"></i></div>
+          <h3>Friendly Baristas</h3>
+          <p>Our warm and knowledgeable team is always ready to help you find your perfect brew.</p>
+        </div>
+        <div class="feature-card reveal-up">
+          <div class="feature-icon"><i class="fas fa-couch"></i></div>
+          <h3>Comfortable Workspace</h3>
+          <p>Ergonomic seating, ample power outlets, and a peaceful atmosphere for productive work sessions.</p>
+        </div>
+        <div class="feature-card reveal-up">
+          <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Fast Service</h3>
+          <p>Efficient ordering and preparation so you can enjoy your coffee without the long wait.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Menu</span>
+        <h2 class="section-title">Explore Our Menu</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+      </div>
+
+      <!-- Menu Filter Tabs -->
+      <div class="menu-filters" role="tablist" aria-label="Menu categories">
+        <button class="menu-filter active" data-category="all" role="tab" aria-selected="true">All</button>
+        <button class="menu-filter" data-category="espresso" role="tab" aria-selected="false">Espresso</button>
+        <button class="menu-filter" data-category="cappuccino" role="tab" aria-selected="false">Cappuccino</button>
+        <button class="menu-filter" data-category="latte" role="tab" aria-selected="false">Latte</button>
+        <button class="menu-filter" data-category="mocha" role="tab" aria-selected="false">Mocha</button>
+        <button class="menu-filter" data-category="americano" role="tab" aria-selected="false">Americano</button>
+        <button class="menu-filter" data-category="cold-brew" role="tab" aria-selected="false">Cold Brew</button>
+        <button class="menu-filter" data-category="tea" role="tab" aria-selected="false">Tea</button>
+        <button class="menu-filter" data-category="smoothies" role="tab" aria-selected="false">Smoothies</button>
+        <button class="menu-filter" data-category="pastries" role="tab" aria-selected="false">Pastries</button>
+        <button class="menu-filter" data-category="sandwiches" role="tab" aria-selected="false">Sandwiches</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" role="tabpanel">
+        <!-- Espresso -->
+        <div class="menu-item reveal-up" data-category="espresso">
+          <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&h=300&fit=crop" alt="Classic Espresso shot" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Classic Espresso</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>Rich, bold single-origin espresso with a perfect golden crema.</p>
+            <button class="btn btn-small btn-order" data-item="Classic Espresso" data-price="3.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="espresso">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=400&h=300&fit=crop" alt="Double Espresso" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Double Espresso</h3>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p>Two shots of our finest espresso for an extra kick of energy.</p>
+            <button class="btn btn-small btn-order" data-item="Double Espresso" data-price="4.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="espresso">
+          <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&h=300&fit=crop" alt="Espresso Macchiato" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Espresso Macchiato</h3>
+              <span class="menu-price">$4.00</span>
+            </div>
+            <p>Espresso stained with a dollop of velvety steamed milk foam.</p>
+            <button class="btn btn-small btn-order" data-item="Espresso Macchiato" data-price="4.00">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Cappuccino -->
+        <div class="menu-item reveal-up" data-category="cappuccino">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop" alt="Classic Cappuccino" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Classic Cappuccino</h3>
+              <span class="menu-price">$4.75</span>
+            </div>
+            <p>Perfect harmony of espresso, steamed milk, and silky foam.</p>
+            <button class="btn btn-small btn-order" data-item="Classic Cappuccino" data-price="4.75">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="cappuccino">
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=400&h=300&fit=crop" alt="Vanilla Cappuccino" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Vanilla Cappuccino</h3>
+              <span class="menu-price">$5.25</span>
+            </div>
+            <p>Our classic cappuccino infused with Madagascar vanilla bean.</p>
+            <button class="btn btn-small btn-order" data-item="Vanilla Cappuccino" data-price="5.25">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="cappuccino">
+          <img src="https://images.unsplash.com/photo-1557006021-b85faa2bc5e2?w=400&h=300&fit=crop" alt="Caramel Cappuccino" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Caramel Cappuccino</h3>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Silky cappuccino with house-made caramel drizzle and foam art.</p>
+            <button class="btn btn-small btn-order" data-item="Caramel Cappuccino" data-price="5.50">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Latte -->
+        <div class="menu-item reveal-up" data-category="latte">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Caf&eacute; Latte" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Caf&eacute; Latte</h3>
+              <span class="menu-price">$4.75</span>
+            </div>
+            <p>Smooth espresso blended with creamy steamed milk and delicate latte art.</p>
+            <button class="btn btn-small btn-order" data-item="Caf&eacute; Latte" data-price="4.75">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="latte">
+          <img src="https://images.unsplash.com/photo-1592318951566-70f6f0ac4463?w=400&h=300&fit=crop" alt="Hazelnut Latte" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Hazelnut Latte</h3>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Rich latte with roasted hazelnut flavor and a hint of sweetness.</p>
+            <button class="btn btn-small btn-order" data-item="Hazelnut Latte" data-price="5.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="latte">
+          <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=400&h=300&fit=crop" alt="Matcha Latte" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Matcha Latte</h3>
+              <span class="menu-price">$5.75</span>
+            </div>
+            <p>Ceremonial-grade Japanese matcha whisked with creamy steamed milk.</p>
+            <button class="btn btn-small btn-order" data-item="Matcha Latte" data-price="5.75">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Mocha -->
+        <div class="menu-item reveal-up" data-category="mocha">
+          <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&h=300&fit=crop" alt="Classic Mocha" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Classic Mocha</h3>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Espresso meets Belgian chocolate with steamed milk and whipped cream.</p>
+            <button class="btn btn-small btn-order" data-item="Classic Mocha" data-price="5.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="mocha">
+          <img src="https://images.unsplash.com/photo-1606791405792-1004f1718d0c?w=400&h=300&fit=crop" alt="White Chocolate Mocha" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>White Chocolate Mocha</h3>
+              <span class="menu-price">$5.75</span>
+            </div>
+            <p>Creamy white chocolate blended with espresso and topped with whipped cream.</p>
+            <button class="btn btn-small btn-order" data-item="White Chocolate Mocha" data-price="5.75">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Americano -->
+        <div class="menu-item reveal-up" data-category="americano">
+          <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?w=400&h=300&fit=crop" alt="Classic Americano" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Classic Americano</h3>
+              <span class="menu-price">$3.75</span>
+            </div>
+            <p>Bold espresso diluted with hot water for a smooth, full-bodied coffee.</p>
+            <button class="btn btn-small btn-order" data-item="Classic Americano" data-price="3.75">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="americano">
+          <img src="https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=300&fit=crop" alt="Iced Americano" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Iced Americano</h3>
+              <span class="menu-price">$4.25</span>
+            </div>
+            <p>Refreshing espresso over ice with cold water for a crisp, clean taste.</p>
+            <button class="btn btn-small btn-order" data-item="Iced Americano" data-price="4.25">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Cold Brew -->
+        <div class="menu-item reveal-up" data-category="cold-brew">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Classic Cold Brew" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Classic Cold Brew</h3>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p>Slow-steeped for 24 hours for an incredibly smooth, bold flavor.</p>
+            <button class="btn btn-small btn-order" data-item="Classic Cold Brew" data-price="4.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="cold-brew">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&h=300&fit=crop" alt="Vanilla Sweet Cream Cold Brew" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Vanilla Sweet Cream Cold Brew</h3>
+              <span class="menu-price">$5.25</span>
+            </div>
+            <p>Cold brew topped with house-made vanilla sweet cream that cascades through.</p>
+            <button class="btn btn-small btn-order" data-item="Vanilla Sweet Cream Cold Brew" data-price="5.25">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="cold-brew">
+          <img src="https://images.unsplash.com/photo-1494314671902-399b18174975?w=400&h=300&fit=crop" alt="Nitro Cold Brew" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Nitro Cold Brew</h3>
+              <span class="menu-price">$5.75</span>
+            </div>
+            <p>Nitrogen-infused cold brew with a velvety, cascading texture and creamy head.</p>
+            <button class="btn btn-small btn-order" data-item="Nitro Cold Brew" data-price="5.75">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Tea -->
+        <div class="menu-item reveal-up" data-category="tea">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop" alt="Earl Grey Tea" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Earl Grey</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>Classic black tea with bergamot oil for a citrusy, aromatic experience.</p>
+            <button class="btn btn-small btn-order" data-item="Earl Grey" data-price="3.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="tea">
+          <img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=400&h=300&fit=crop" alt="Green Tea" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Jasmine Green Tea</h3>
+              <span class="menu-price">$3.75</span>
+            </div>
+            <p>Delicate green tea infused with natural jasmine blossoms.</p>
+            <button class="btn btn-small btn-order" data-item="Jasmine Green Tea" data-price="3.75">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="tea">
+          <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&h=300&fit=crop" alt="Chai Latte" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Chai Latte</h3>
+              <span class="menu-price">$4.75</span>
+            </div>
+            <p>Spiced black tea with cinnamon, cardamom, and ginger blended with steamed milk.</p>
+            <button class="btn btn-small btn-order" data-item="Chai Latte" data-price="4.75">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Smoothies -->
+        <div class="menu-item reveal-up" data-category="smoothies">
+          <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=400&h=300&fit=crop" alt="Berry Blast Smoothie" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Berry Blast</h3>
+              <span class="menu-price">$6.50</span>
+            </div>
+            <p>Mixed berries, banana, Greek yogurt, and honey blended to perfection.</p>
+            <button class="btn btn-small btn-order" data-item="Berry Blast" data-price="6.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="smoothies">
+          <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400&h=300&fit=crop" alt="Tropical Mango Smoothie" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Tropical Mango</h3>
+              <span class="menu-price">$6.75</span>
+            </div>
+            <p>Fresh mango, pineapple, coconut milk, and a splash of lime.</p>
+            <button class="btn btn-small btn-order" data-item="Tropical Mango" data-price="6.75">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="smoothies">
+          <img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?w=400&h=300&fit=crop" alt="Green Detox Smoothie" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Green Detox</h3>
+              <span class="menu-price">$7.00</span>
+            </div>
+            <p>Spinach, kale, banana, apple, ginger, and chia seeds for a healthy boost.</p>
+            <button class="btn btn-small btn-order" data-item="Green Detox" data-price="7.00">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Pastries -->
+        <div class="menu-item reveal-up" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=400&h=300&fit=crop" alt="Butter Croissant" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Butter Croissant</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>Flaky, golden French croissant made with premium European butter.</p>
+            <button class="btn btn-small btn-order" data-item="Butter Croissant" data-price="3.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?w=400&h=300&fit=crop" alt="Chocolate Muffin" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Chocolate Muffin</h3>
+              <span class="menu-price">$3.75</span>
+            </div>
+            <p>Moist double-chocolate muffin with chocolate chips baked fresh daily.</p>
+            <button class="btn btn-small btn-order" data-item="Chocolate Muffin" data-price="3.75">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&h=300&fit=crop" alt="Blueberry Scone" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Blueberry Scone</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>Tender, buttery scone bursting with fresh blueberries and lemon glaze.</p>
+            <button class="btn btn-small btn-order" data-item="Blueberry Scone" data-price="3.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="pastries">
+          <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=400&h=300&fit=crop" alt="Cinnamon Roll" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Cinnamon Roll</h3>
+              <span class="menu-price">$4.25</span>
+            </div>
+            <p>Warm, gooey cinnamon roll with cream cheese frosting. Our bestseller!</p>
+            <button class="btn btn-small btn-order" data-item="Cinnamon Roll" data-price="4.25">Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Sandwiches -->
+        <div class="menu-item reveal-up" data-category="sandwiches">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&h=300&fit=crop" alt="Turkey Avocado Sandwich" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Turkey Avocado</h3>
+              <span class="menu-price">$8.50</span>
+            </div>
+            <p>Sliced turkey, fresh avocado, Swiss cheese, and herb aioli on sourdough.</p>
+            <button class="btn btn-small btn-order" data-item="Turkey Avocado" data-price="8.50">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="sandwiches">
+          <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=400&h=300&fit=crop" alt="Caprese Panini" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Caprese Panini</h3>
+              <span class="menu-price">$8.00</span>
+            </div>
+            <p>Fresh mozzarella, tomatoes, basil, and balsamic glaze on pressed ciabatta.</p>
+            <button class="btn btn-small btn-order" data-item="Caprese Panini" data-price="8.00">Add to Order</button>
+          </div>
+        </div>
+        <div class="menu-item reveal-up" data-category="sandwiches">
+          <img src="https://images.unsplash.com/photo-1481070555726-e2fe8357725c?w=400&h=300&fit=crop" alt="Grilled Chicken Club" loading="lazy" />
+          <div class="menu-item-content">
+            <div class="menu-item-header">
+              <h3>Grilled Chicken Club</h3>
+              <span class="menu-price">$9.00</span>
+            </div>
+            <p>Herb-grilled chicken, bacon, lettuce, tomato, and garlic mayo on toasted brioche.</p>
+            <button class="btn btn-small btn-order" data-item="Grilled Chicken Club" data-price="9.00">Add to Order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Specials -->
+  <section class="section specials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Specials</span>
+        <h2 class="section-title">Featured Specials</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+        <p class="section-subtitle">Limited-time creations crafted by our head barista</p>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card reveal-up">
+          <div class="special-badge">New</div>
+          <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=400&fit=crop" alt="Salted Caramel Frappe" loading="lazy" />
+          <div class="special-content">
+            <h3>Salted Caramel Frappe</h3>
+            <p>Blended espresso with salted caramel, cream, and caramel drizzle.</p>
+            <div class="special-footer">
+              <span class="special-price">$6.50</span>
+              <button class="btn btn-small btn-order" data-item="Salted Caramel Frappe" data-price="6.50">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="special-card reveal-up">
+          <div class="special-badge">Popular</div>
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=400&h=400&fit=crop" alt="Lavender Honey Latte" loading="lazy" />
+          <div class="special-content">
+            <h3>Lavender Honey Latte</h3>
+            <p>Calming lavender syrup with local honey, espresso, and oat milk.</p>
+            <div class="special-footer">
+              <span class="special-price">$5.75</span>
+              <button class="btn btn-small btn-order" data-item="Lavender Honey Latte" data-price="5.75">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="special-card reveal-up">
+          <div class="special-badge">Seasonal</div>
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=400&fit=crop" alt="Pumpkin Spice Latte" loading="lazy" />
+          <div class="special-content">
+            <h3>Pumpkin Spice Latte</h3>
+            <p>Real pumpkin puree, warm spices, espresso, and steamed milk topped with cream.</p>
+            <div class="special-footer">
+              <span class="special-price">$5.95</span>
+              <button class="btn btn-small btn-order" data-item="Pumpkin Spice Latte" data-price="5.95">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="special-card reveal-up">
+          <div class="special-badge">Chef's Pick</div>
+          <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&h=400&fit=crop" alt="Tiramisu Mocha" loading="lazy" />
+          <div class="special-content">
+            <h3>Tiramisu Mocha</h3>
+            <p>Espresso, mascarpone-flavored cream, cocoa, and a hint of amaretto.</p>
+            <div class="special-footer">
+              <span class="special-price">$6.25</span>
+              <button class="btn btn-small btn-order" data-item="Tiramisu Mocha" data-price="6.25">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="special-card reveal-up">
+          <div class="special-badge">Trending</div>
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&h=300&fit=crop" alt="Rose Cardamom Cold Brew" loading="lazy" />
+          <div class="special-content">
+            <h3>Rose Cardamom Cold Brew</h3>
+            <p>24-hour cold brew infused with rose water, cardamom, and a touch of cream.</p>
+            <div class="special-footer">
+              <span class="special-price">$5.95</span>
+              <button class="btn btn-small btn-order" data-item="Rose Cardamom Cold Brew" data-price="5.95">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="special-card reveal-up">
+          <div class="special-badge">Limited</div>
+          <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=400&h=300&fit=crop" alt="Coconut Matcha Fusion" loading="lazy" />
+          <div class="special-content">
+            <h3>Coconut Matcha Fusion</h3>
+            <p>Premium matcha blended with creamy coconut milk and vanilla bean.</p>
+            <div class="special-footer">
+              <span class="special-price">$6.00</span>
+              <button class="btn btn-small btn-order" data-item="Coconut Matcha Fusion" data-price="6.00">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery</span>
+        <h2 class="section-title">Our Gallery</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item-tall reveal-up">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=800&fit=crop" alt="Barista pouring latte art" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Latte Art</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=400&fit=crop" alt="Cozy caf&eacute; interior with warm lighting" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Our Space</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600&h=400&fit=crop" alt="Freshly baked pastries display" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Fresh Pastries</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item-wide reveal-up">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&h=400&fit=crop" alt="Coffee beans being roasted" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Bean Roasting</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&h=400&fit=crop" alt="Customers enjoying coffee" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Happy Customers</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?w=600&h=400&fit=crop" alt="Specialty coffee drinks" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Specialty Drinks</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item-tall reveal-up">
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=600&h=800&fit=crop" alt="Barista at work" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Our Baristas</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=600&h=400&fit=crop" alt="Beautiful dessert plating" loading="lazy" />
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+            <span>Desserts</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal-up">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Brew Haven is my go-to spot! The cappuccinos are perfection, and the atmosphere is so warm and inviting. I love working here on weekends."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Sarah Johnson" loading="lazy" />
+            <div>
+              <h4>Sarah Johnson</h4>
+              <span>Regular Customer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal-up">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"The best espresso in town, hands down. The baristas really know their craft, and the pastries are always fresh. A hidden gem!"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Michael Chen" loading="lazy" />
+            <div>
+              <h4>Michael Chen</h4>
+              <span>Coffee Enthusiast</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal-up">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"I bring my laptop here every morning. Free Wi-Fi, comfortable seats, amazing lattes, and the friendliest staff. What more could you ask for?"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Emily Rodriguez" loading="lazy" />
+            <div>
+              <h4>Emily Rodriguez</h4>
+              <span>Freelancer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal-up">
+          <div class="testimonial-stars" aria-label="4 out of 5 stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testimonial-text">"Their seasonal specials are incredible! The Pumpkin Spice Latte is the real deal &mdash; made with actual pumpkin. And the cinnamon rolls? Divine!"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face" alt="David Park" loading="lazy" />
+            <div>
+              <h4>David Park</h4>
+              <span>Food Blogger</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Online Section -->
+  <section class="section order-section" id="order">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Order</span>
+        <h2 class="section-title">Order Online</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+        <p class="section-subtitle">Build your order and pick up at the caf&eacute;</p>
+      </div>
+      <div class="order-container">
+        <div class="order-cart">
+          <h3><i class="fas fa-shopping-cart"></i> Your Order</h3>
+          <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Your cart is empty. Browse our menu to add items!</p>
+          </div>
+          <div class="cart-total" id="cartTotal" style="display:none;">
+            <div class="cart-total-row">
+              <span>Subtotal:</span>
+              <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="cart-total-row">
+              <span>Tax (8%):</span>
+              <span id="cartTax">$0.00</span>
+            </div>
+            <div class="cart-total-row cart-grand-total">
+              <span>Total:</span>
+              <span id="cartGrandTotal">$0.00</span>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-checkout" id="checkoutBtn" style="display:none;">
+            <i class="fas fa-credit-card"></i> Checkout
+          </button>
+        </div>
+
+        <!-- Reservation Form -->
+        <div class="reservation-form">
+          <h3><i class="fas fa-calendar-alt"></i> Reserve a Table</h3>
+          <form id="reservationForm">
+            <div class="form-group">
+              <label for="resName">Full Name</label>
+              <input type="text" id="resName" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resDate">Date</label>
+                <input type="date" id="resDate" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="resTime">Time</label>
+                <input type="time" id="resTime" name="time" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resGuests">Guests</label>
+                <select id="resGuests" name="guests" required>
+                  <option value="">Select</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 People</option>
+                  <option value="3">3 People</option>
+                  <option value="4">4 People</option>
+                  <option value="5">5 People</option>
+                  <option value="6">6+ People</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="resPhone">Phone</label>
+                <input type="tel" id="resPhone" name="phone" placeholder="(555) 123-4567" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="resNotes">Special Requests</label>
+              <textarea id="resNotes" name="notes" placeholder="Any special requests or dietary needs..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-check"></i> Reserve Table
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="section-divider"><i class="fas fa-coffee"></i></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-card">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Visit Us</h4>
+                <p>123 Coffee Lane, Brewville<br />New York, NY 10001</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h4>Call Us</h4>
+                <p>(555) 123-4567</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email Us</h4>
+                <p>hello@brewhavencafe.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Business Hours</h4>
+                <p>Mon &ndash; Fri: 6:00 AM &ndash; 9:00 PM<br />
+                   Sat &ndash; Sun: 7:00 AM &ndash; 10:00 PM</p>
+              </div>
+            </div>
+          </div>
+          <!-- Google Maps -->
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878428698!3d40.74076794379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sGoogle!5e0!3m2!1sen!2sus!4v1635790266576"
+              width="100%"
+              height="250"
+              style="border:0; border-radius: 12px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Brew Haven Caf&eacute; location on Google Maps"
+            ></iframe>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="How can we help?" required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" placeholder="Tell us what's on your mind..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#home" class="footer-logo">
+            <i class="fas fa-mug-hot"></i>
+            <span>Brew Haven</span>
+          </a>
+          <p>Crafting the perfect cup since 2014. Visit us for an unforgettable coffee experience in the heart of the city.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Opening Hours</h4>
+          <ul>
+            <li><span>Monday &ndash; Friday</span><span>6:00 AM &ndash; 9:00 PM</span></li>
+            <li><span>Saturday</span><span>7:00 AM &ndash; 10:00 PM</span></li>
+            <li><span>Sunday</span><span>7:00 AM &ndash; 10:00 PM</span></li>
+            <li><span>Holidays</span><span>8:00 AM &ndash; 6:00 PM</span></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe for exclusive deals, new menu items, and coffee tips!</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" required aria-label="Email for newsletter" />
+            <button type="submit" aria-label="Subscribe to newsletter"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Brew Haven Caf&eacute;. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Order Button -->
+  <a href="#order" class="floating-order-btn" aria-label="Order Now">
+    <i class="fas fa-shopping-bag"></i>
+    <span>Order</span>
+  </a>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Gallery Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image gallery" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close gallery">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage"></span>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal-overlay" id="checkoutModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modalTitle">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-icon"><i class="fas fa-check-circle"></i></div>
+      <h3 id="modalTitle">Order Confirmed!</h3>
+      <p id="modalMessage">Thank you for your order. We'll have it ready for pickup shortly!</p>
+      <button class="btn btn-primary modal-btn" id="modalClose">Got it!</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
