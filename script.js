@@ -1,1 +1,2 @@
-console.log("hello world");
+// Application entry point
+"use strict";
